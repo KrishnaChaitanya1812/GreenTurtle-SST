@@ -1,0 +1,9 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+.Rapp.history
+turtles_raw.csv
+green_turtle_occurrences_GBR_candidate.csv
+green_turtle_occurrences_GBR_final.csv
